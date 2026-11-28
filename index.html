@@ -271,7 +271,7 @@ tw-story {
 /*наложеная картинка*/
 .overlay-img {
  position: absolute;
-  width: 20%;        /* размер: уменьши/увеличь это число */
+  width: 30%;        /* размер: уменьши/увеличь это число */
   height: auto;        /* высота подстроится под ширину */
   max-width: 100%;      /* опционально: не больше 40% ширины экрана */   
   margin-left: 0px;          /* чем меньше число — тем ближе к левому краю; 0 = прижать к краю */
@@ -314,8 +314,8 @@ display:block;
 		}
 /*размер картинки в модульном окне*/
 .responsive-img {
-  width: 200px;
-  height:200px;
+  width: 30%;
+  height:30%;
 		}
 
 /*настройки истории общие*/
@@ -518,7 +518,7 @@ tw-sidebar tw-icon {
 
 
 @media (max-width: 600px) {
-  body { font-size: 18px; }        /* покрупнее для чтения с экрана */
+  body { font-size: 8px; }        /* покрупнее для чтения с экрана */
   .sidebar { display: none; }      /* скрыть сайдбар SugarCube, если мешает */
   #passages { padding: 0 12px; }
 }
@@ -835,6 +835,7 @@ setInterval(function () {
 -Господи помилуй,не уж то дикое зверьё прообралось в город?!Очень похоже на медведя.А если он голоден или ранен...Думаю нам лучше поторопиться!&lt;/div&gt;
 
 &lt;div class=&quot;dialogue-box dialogue-box-red dialogue-box-left&quot;&gt;
+&lt;select&gt;
   &lt;label for=&quot;Выбрать вариант:&quot;&gt;Вы:&lt;/label&gt;
 
 
@@ -856,6 +857,7 @@ setInterval(function () {
 ]
 
 |scene)[Сделайте выбор.]
+&lt;/select&gt;
 &lt;/div&gt;</tw-passagedata><tw-passagedata pid="7" name="Оружие" tags="location_2" position="700,575" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/yjas.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;,&#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
@@ -873,7 +875,7 @@ setInterval(function () {
 Думаю нам лучше поторопиться!&lt;/div&gt;
 
 &lt;div class=&quot;dialogue-box dialogue-box-green dialogue-box-left&quot;&gt;
-  &lt;label for=&quot;navigation&quot;&gt;Вы:&lt;/label&gt;
+  &lt;label for=&quot;Выбрать вариант:&quot;&gt;Вы:&lt;/label&gt;
 
 
 (dropdown: bind $choice, &quot;Выбрать вариант:&quot;,&quot;-Думаю вы правы,нужно скорее возвращаться!&quot;, &quot;-Это было далеко,уверен что нам нечего бояться&quot;)
@@ -907,7 +909,7 @@ setInterval(function () {
 Внезапно вы услышали истошный крик,где то не подалёку,при чем не один.Будто стая диких зверей устроила перекличку.То там,то тут разносились визги и рычание.Одни раздавались ближе,другие дальше.От этих звуков по коже у вас пронеслись мурашки.&lt;/div&gt;
 
 &lt;div class=&quot;dialogue-box dialogue-box-blue dialogue-box-left&quot;&gt;
-  &lt;label for=&quot;navigation&quot;&gt;Вы:&lt;/label&gt;
+  &lt;label for=&quot;Выбрать вариант:&quot;&gt;Вы:&lt;/label&gt;
 
 
 (dropdown: bind $choice,&quot;Выбрать вариант:&quot;,&quot;-Нужно валить мы привлекли много внимания!&quot;,&quot;-Что это было?Не похоже на зверей.&quot;)
@@ -1412,7 +1414,8 @@ setInterval(function () {
 &lt;div class=&quot;rad-glow&quot;&gt;&lt;h1&gt;Путь домой&lt;/h1&gt;&lt;/div&gt;
 &lt;div class=&quot;dialogue-box dialogue-box-blue dialogue-box-center&quot;&gt;Набрав лекарств и еды,вы снова спустились в тонели метро и отправились в бункер.Вдруг вы услышали плачь,похожий на плачь маленькой девочки.&lt;/div&gt;
 &lt;div class=&quot;dialogue-box dialogue-box-blue dialogue-box-left&quot;&gt;
-&lt;label for=&quot;navigation&quot;&gt;Вы остановились и прислушались&lt;/label&gt;
+&lt;select&gt;
+&lt;label for=&quot;Выбрать вариант:&quot;&gt;Вы остановились и прислушались&lt;/label&gt;
 
 (dropdown: bind $choice,
 &quot;Выбрать вариант:&quot;,&quot;-Пойти проверить.&quot;, &quot;-Не обращать внимания.&quot;)

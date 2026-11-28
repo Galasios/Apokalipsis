@@ -9,7 +9,11 @@
 </head>
 <body>
 <tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play Апокалипсис.</tw-noscript></noscript></tw-story>
-<tw-storydata name="Апокалипсис" startnode="17" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="B87B9FEC-4E82-4EA9-8389-6CD3D0EB1819" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">/*яркие клавиши звука*/
+<tw-storydata name="Апокалипсис" startnode="17" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="B87B9FEC-4E82-4EA9-8389-6CD3D0EB1819" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">* {
+  box-sizing: border-box;
+}
+
+/*яркие клавиши звука*/
 .btn-music {
   display: inline-flex;
   align-items: center;
@@ -207,6 +211,8 @@ tw-story[tags~="location"]{
 
 /*Общий стиль рамки*/
 .dialogue-box{
+overflow-wrap: break-word;
+word-break: break-word;
 display: inline-block;      /* элемент сжимается до размера текста */
 width: 100%; 
 max-width: 100%;        /* ширина ровно по содержимому */

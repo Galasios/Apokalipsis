@@ -12,7 +12,14 @@
 <tw-storydata name="Апокалипсис" startnode="17" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="B87B9FEC-4E82-4EA9-8389-6CD3D0EB1819" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">* {
   box-sizing: border-box;
 }
-
+@media (max-width: 600px) {
+  .dialogue-box-right,
+  .dialogue-box-left {
+    margin-left: 0;
+    margin-right: 0;
+    width: 100%;
+  }
+}
 /*яркие клавиши звука*/
 .btn-music {
   display: inline-flex;
@@ -828,10 +835,10 @@ setInterval(function () {
 -Господи помилуй,не уж то дикое зверьё прообралось в город?!Очень похоже на медведя.А если он голоден или ранен...Думаю нам лучше поторопиться!&lt;/div&gt;
 
 &lt;div class=&quot;dialogue-box dialogue-box-red dialogue-box-left&quot;&gt;
-  &lt;label for=&quot;navigation&quot;&gt;Вы:&lt;/label&gt;
+  &lt;label for=&quot;Выбрать вариант:&quot;&gt;Вы:&lt;/label&gt;
 
 
-(dropdown: bind $choice, &quot;Выбрать вариант:&quot;,&quot;-Думаю вы правы,нужно скорее возвращаться!&quot;, &quot;-Это было далеко,уверен что нам нечего бояться&quot;)
+(dropdown: bind $choice,&quot;Выбрать вариант:&quot;,&quot;-Думаю вы правы,нужно скорее возвращаться!&quot;, &quot;-Это было далеко,уверен что нам нечего бояться&quot;)
 
 (event: when $choice is &quot;-Думаю вы правы,нужно скорее возвращаться!&quot;)[
   (replace: ?scene)[&lt;img src=&quot;images/zombi.jpeg&quot; class=&quot;overlay-img-2 danger-title&quot; alt=&quot;Наложение&quot;&gt;

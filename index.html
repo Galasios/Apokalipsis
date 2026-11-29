@@ -252,13 +252,14 @@ background-color:rgba(26, 199, 43, 0.81);
 }
 /*растянуть текст на всю страницу*/
 tw-story {
-  padding:0;
-  margin:0;
-  width:100%;
-  max-width:none;
-  background-position:absolute;
-  background-size:cover;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  background-position: center;
+  background-size: cover;        /* заполняет без искажения пропорций */
   background-repeat: no-repeat;
+  background-attachment: fixed;  /* фон не едет при прокрутке — красиво на компе */
 }
 /*наложеная картинка*/
 .overlay-img {
@@ -555,6 +556,12 @@ select {
 @media (max-width: 600px) {
  .overlay-img {
     width: 50%;
+  }
+ tw-story {
+    background-attachment: scroll; /* на телефонах fixed работает плохо — отключаем */
+    background-position: top center;
+    /* вариант 1 — картинка целиком по ширине: */
+    background-size: 100% auto;
   }
 h1{
 font-size: 24px;

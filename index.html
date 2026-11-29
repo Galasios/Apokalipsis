@@ -9,14 +9,7 @@
 </head>
 <body>
 <tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play Апокалипсис.</tw-noscript></noscript></tw-story>
-<tw-storydata name="Апокалипсис" startnode="17" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="B87B9FEC-4E82-4EA9-8389-6CD3D0EB1819" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">@media (max-width: 600px) {
-    margin-left: auto;  /* auto слева + auto справа = центрирование */
-    margin-right: auto;
-    width: 90%;         /* 90% ширины экрана */
-    max-width: 100%;
-    box-sizing: border-box;
-  }
-
+<tw-storydata name="Апокалипсис" startnode="17" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="B87B9FEC-4E82-4EA9-8389-6CD3D0EB1819" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">
 /*яркие клавиши звука*/
 .btn-music {
   display: inline-flex;
@@ -516,12 +509,6 @@ tw-sidebar tw-icon {
 }
 
 
-@media (max-width: 600px) {
-  body { font-size: 16px; }        /* покрупнее для чтения с экрана */
-  .sidebar { display: none; }      /* скрыть сайдбар SugarCube, если мешает */
-  #passages { padding: 0 12px; }
-}
-
 html {
   -webkit-text-size-adjust: 100%;
   touch-action: manipulation; /* убирает задержку тапа */
@@ -557,7 +544,30 @@ color:rgb(223,242,17)
   box-sizing: border-box !important;
   overflow-wrap: break-word !important;
 }
-</style><script role="script" id="twine-user-script" type="text/twine-javascript">
+
+select {
+  max-width: 100%;     /* не шире родителя */
+  width: 100%;         /* занимает всю ширину рамки */
+  box-sizing: border-box;
+  white-space: normal; /* разрешаем перенос в некоторых браузерах */
+}
+
+
+/* ===== МОБИЛЬНЫЕ ЭКРАНЫ ===== */
+@media (max-width: 600px) {
+  body { font-size: 18px; }
+  .sidebar { display: none; }
+  #passages { padding: 0 12px; }
+  .dialogue-box-right,
+  .dialogue-box-left,
+  .dialogue-box-center {
+    display: block;          /* block + auto-поля = работает центрирование */
+    margin-left: auto;       /* центрирование по горизонтали */
+    margin-right: auto;
+    width: 90%;              /* рамка уже экрана, поля по бокам */
+    max-width: 100%;
+  }
+}</style><script role="script" id="twine-user-script" type="text/twine-javascript">
 // ===== Музыка для Harlowe: трек задаётся меткой в пассаже =====
 (function() {
   var audio = document.createElement('audio');

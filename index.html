@@ -9,15 +9,17 @@
 </head>
 <body>
 <tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play Апокалипсис.</tw-noscript></noscript></tw-story>
-<tw-storydata name="Апокалипсис" startnode="17" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="B87B9FEC-4E82-4EA9-8389-6CD3D0EB1819" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">
-@media (max-width: 600px) {
+<tw-storydata name="Апокалипсис" startnode="17" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="B87B9FEC-4E82-4EA9-8389-6CD3D0EB1819" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">@media (max-width: 600px) {
   .dialogue-box-right,
   .dialogue-box-left {
-    margin-left: 0;
-    margin-right: 0;
-    width: 100%;
+    margin-left: auto;  /* auto слева + auto справа = центрирование */
+    margin-right: auto;
+    width: 90%;         /* 90% ширины экрана */
+    max-width: 100%;
+    box-sizing: border-box;
   }
 }
+
 /*яркие клавиши звука*/
 .btn-music {
   display: inline-flex;
@@ -314,8 +316,8 @@ display:block;
 		}
 /*размер картинки в модульном окне*/
 .responsive-img {
-  width: 30%;
-  height:30%;
+  width: 50%;
+  height:50%;
 		}
 
 /*настройки истории общие*/
@@ -518,7 +520,7 @@ tw-sidebar tw-icon {
 
 
 @media (max-width: 600px) {
-  body { font-size: 8px; }        /* покрупнее для чтения с экрана */
+  body { font-size: 12px; }        /* покрупнее для чтения с экрана */
   .sidebar { display: none; }      /* скрыть сайдбар SugarCube, если мешает */
   #passages { padding: 0 12px; }
 }
@@ -835,7 +837,6 @@ setInterval(function () {
 -Господи помилуй,не уж то дикое зверьё прообралось в город?!Очень похоже на медведя.А если он голоден или ранен...Думаю нам лучше поторопиться!&lt;/div&gt;
 
 &lt;div class=&quot;dialogue-box dialogue-box-red dialogue-box-left&quot;&gt;
-&lt;select&gt;
   &lt;label for=&quot;Выбрать вариант:&quot;&gt;Вы:&lt;/label&gt;
 
 
@@ -857,7 +858,6 @@ setInterval(function () {
 ]
 
 |scene)[Сделайте выбор.]
-&lt;/select&gt;
 &lt;/div&gt;</tw-passagedata><tw-passagedata pid="7" name="Оружие" tags="location_2" position="700,575" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/yjas.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;,&#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;

@@ -554,32 +554,44 @@ select {
 
 /* ===== МОБИЛЬНЫЕ ЭКРАНЫ ===== */
 @media (max-width: 600px) {
-  body { font-size: 18px; }
-  .sidebar { display: none; }
-  #passages { padding: 0 12px; }
- .overlay-img {
+  body {
+    font-size: 18px;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  #passages {
+    padding: 0 12px;
+  }
+
+  .overlay-img {
     width: 50%;
   }
- tw-story {
+
+  tw-story {
     background-attachment: scroll; /* на телефонах fixed работает плохо — отключаем */
     background-position: top center;
-    /* вариант 1 — картинка целиком по ширине: */
-    background-size: 100% auto;
+    background-size: 100% auto;    /* картинка целиком по ширине */
   }
-h1{
-font-size: 24px;
+
+  h1 {
+    font-size: 24px;
   }
-.danger-title,
+
+  .danger-title,           /* ← вот здесь не хватало запятой */
   .dialogue-box-right,
   .dialogue-box-left,
   .dialogue-box-center {
-    display: block;          /* block + auto-поля = работает центрирование */
-    margin-left: auto;       /* центрирование по горизонтали */
+    display: block;        /* block + auto-поля = работает центрирование */
+    margin-left: auto;
     margin-right: auto;
-    width: 90%;              /* рамка уже экрана, поля по бокам */
+    width: 90%;
     max-width: 100%;
   }
-}</style><script role="script" id="twine-user-script" type="text/twine-javascript">
+}
+</style><script role="script" id="twine-user-script" type="text/twine-javascript">
 // ===== Музыка для Harlowe: трек задаётся меткой в пассаже =====
 (function() {
   var audio = document.createElement('audio');

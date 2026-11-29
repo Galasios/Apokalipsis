@@ -262,12 +262,10 @@ tw-story {
 }
 /*наложеная картинка*/
 .overlay-img {
- position: absolute;
-  width: 30%;        /* размер: уменьши/увеличь это число */
-  height: auto;        /* высота подстроится под ширину */
-  max-width: 100%;      /* опционально: не больше 40% ширины экрана */   
-  margin-left: 0px;          /* чем меньше число — тем ближе к левому краю; 0 = прижать к краю */
-  z-index: 10;
+  display: block;      /* картинка отдельным блоком, а не «внутри» строки */
+  width: 30%;
+  height: auto;
+  margin: 0 auto 12px; /* по центру, отступ снизу до текста */
 }
 
 .overlay-img-2 {
@@ -566,6 +564,9 @@ select {
     margin-right: auto;
     width: 90%;              /* рамка уже экрана, поля по бокам */
     max-width: 100%;
+ .overlay-img {
+    width: 50%;
+  }
   }
 }</style><script role="script" id="twine-user-script" type="text/twine-javascript">
 // ===== Музыка для Harlowe: трек задаётся меткой в пассаже =====

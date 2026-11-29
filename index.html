@@ -1443,8 +1443,7 @@ setInterval(function () {
 &lt;select&gt;
 &lt;label for=&quot;Выбрать вариант:&quot;&gt;Вы остановились и прислушались&lt;/label&gt;
 
-(dropdown: bind $choice,
-&quot;Выбрать вариант:&quot;,&quot;-Пойти проверить.&quot;, &quot;-Не обращать внимания.&quot;)
+(dropdown: bind $choice,&quot;Выбрать вариант:&quot;,&quot;-Пойти проверить.&quot;, &quot;-Не обращать внимания.&quot;)
 
 (event: when $choice is &quot;-Пойти проверить.&quot;)[
  (replace: ?scene)[&lt;img src=&quot;images/devochka.jpeg&quot; class=&quot;overlay-img-2 danger-title&quot; alt=&quot;Наложение&quot;&gt;Вы отправились на звук и за одним из поворотов,вы увидели маленькую девочку.Она сидела прижавшись к стене и держала в руках мягкую игрушку.

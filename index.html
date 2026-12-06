@@ -1418,23 +1418,20 @@ setInterval(function () {
 ]
 ]
 &lt;/div&gt;</tw-passagedata><tw-passagedata pid="17" name="Старт" tags="location nosave start" position="575,25" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
-&lt;div class=&quot;rad-glow tw-footer&quot;&gt;&lt;h1&gt;[[Начать игру]]&lt;/h1&gt;
-&lt;div class=&quot;steel-title&quot;&gt;
-&lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;,&#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
-&lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
-&lt;/div&gt;
-&lt;h2&gt;
-(if: (saved-games:) contains &quot;autosave&quot;)[
-  (link: &quot;Продолжить игру&quot;)[
-    (load-game: &quot;autosave&quot;)
-  ]
-]
-(link: &quot;Начать заново&quot;)[
-  (go-to: &quot;ЖМИ СЮДА&quot;)
-]
-&lt;/h2&gt;
-Автор: Евгений Устинов
-Автор идеи:Данил Устинов
+&lt;div class=&quot;rad-glow tw-footer&quot;&gt;
+  &lt;h1&gt;[[Начать игру]]&lt;/h1&gt;
+  &lt;div class=&quot;steel-title&quot;&gt;
+    &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;,&#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
+    &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;h2&gt;
+    (if: (saved-games:) contains &quot;autosave&quot;)[
+      (link: &quot;💾 Загрузить с последнего сохранения&quot;)[(load-game: &quot;autosave&quot;)]
+    ]
+    (link: &quot;🎬 Начать с начала&quot;)[(goto: &quot;age-check&quot;)]
+  &lt;/h2&gt;
+  Автор: Евгений Устинов&lt;br&gt;
+  Автор идеи: Данил Устинов
 &lt;/div&gt;
 (set: $_version to &quot;1.0&quot;)
 (set: $_slot to &quot;autosave&quot;)
@@ -2315,7 +2312,7 @@ setInterval(function () {
 ]
 }&lt;/div&gt;
 
-</tw-passagedata><tw-passagedata pid="48" name="intro" tags="" position="950,0" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
+</tw-passagedata><tw-passagedata pid="48" name="intro" tags="nosave" position="950,0" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
 &lt;div class=&quot;intro-screen&quot;&gt;
   &lt;video id=&quot;introVideo&quot; autoplay muted playsinline&gt;
     &lt;source src=&quot;video/present.mp4&quot; type=&quot;video/mp4&quot;&gt;
@@ -2336,7 +2333,7 @@ setInterval(function () {
     video.addEventListener(&#39;error&#39;, goForward);
   }
 })();
-&lt;/script&gt;</tw-passagedata><tw-passagedata pid="49" name="intro2" tags="" position="1050,0" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
+&lt;/script&gt;</tw-passagedata><tw-passagedata pid="49" name="intro2" tags="nosave" position="1050,0" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
 &lt;div class=&quot;intro-screen&quot;&gt;
   &lt;video id=&quot;introVideo&quot; autoplay muted playsinline&gt;
     &lt;source src=&quot;video/intro2.mp4&quot; type=&quot;video/mp4&quot;&gt;
@@ -2358,13 +2355,14 @@ setInterval(function () {
 })();
 &lt;/script&gt;
 
-</tw-passagedata><tw-passagedata pid="50" name="intro3" tags="" position="1150,0" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
+</tw-passagedata><tw-passagedata pid="50" name="intro3" tags="nosave" position="1150,0" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
 &lt;div class=&quot;intro-screen&quot;&gt;
   &lt;video id=&quot;introVideo&quot; autoplay muted playsinline&gt;
     &lt;source src=&quot;video/intro3.mp4&quot; type=&quot;video/mp4&quot;&gt;
   &lt;/video&gt;
 &lt;/div&gt;
-(click: ?page)[(goto: &quot;Старт&quot;)]</tw-passagedata><tw-passagedata pid="51" name="age-check" tags="" position="450,0" size="100,100">&lt;div class=&quot;age-warning&quot;&gt;
+(click: ?page)[(goto: &quot;Старт&quot;)]
+</tw-passagedata><tw-passagedata pid="51" name="age-check" tags="nosave" position="450,0" size="100,100">&lt;div class=&quot;age-warning&quot;&gt;
   &lt;h2&gt;Внимание&lt;/h2&gt;
   &lt;p&gt;⚠️ Предупреждение: эта история содержит сцены насилия, тревожные образы и эмоционально напряжённые ситуации. Контент предназначен для лиц старше 18 лет. Если вы чувствительны к подобному контенту, возможно, эта история не для вас.&lt;/p&gt;
   &lt;p&gt;Если вам нет 18 лет или подобный контент вам неприятен, пожалуйста, не продолжайте.&lt;/p&gt;

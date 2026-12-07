@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html>
 <head>
-<html lang="ru">	
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1" name="viewport">
 <title>Doomesday 2036</title>
@@ -410,6 +409,11 @@ width: 100%;
 max-width: 100%;        /* ширина ровно по содержимому */
 padding: 10px 15px;      /* отступы внутри рамки, чтобы текст не прилипал */
   border-radius: 8px;         /* опционально: скруглённые углы */
+-webkit-hyphens: auto;
+  hyphens: auto;                /* переносы по слогам с дефисом */
+  overflow-wrap: break-word;    /* страховка на случай сверхдлинных слов */
+  word-break: normal;           /* на случай, если где-то стоит break-all — он и рвёт слова */
+}
 }
 /* рамка справа */
 .dialogue-box-right {

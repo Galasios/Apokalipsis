@@ -755,6 +755,12 @@ select {
   body {
     font-size: 18px;
   }
+
+p {
+  overflow-wrap: break-word;   /* длинные слова переносятся целиком, а не посреди */
+  word-wrap: break-word;       /* то же самое, для старых браузеров */
+  hyphens: auto;               /* аккуратные переносы по слогам */
+}
   .stats-bar {
     top: 0;
     left: 0;

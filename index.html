@@ -420,18 +420,31 @@ padding: 10px 15px;      /* отступы внутри рамки, чтобы �
   margin-left: 50%;
   width: 50%;
   box-sizing: border-box;
-  overflow-wrap: break-word;
+ -webkit-hyphens: auto;
+  hyphens: auto;                /* переносы по слогам с дефисом */
+  overflow-wrap: break-word;    /* страховка на случай сверхдлинных слов */
+  word-break: normal;           /* на случай, если где-то стоит break-all — он и рвёт слова */
+}
 }
 
 /*рамка по центру*/
 .dialogue-box-center{
  margin:0; 
-
+-webkit-hyphens: auto;
+  hyphens: auto;                /* переносы по слогам с дефисом */
+  overflow-wrap: break-word;    /* страховка на случай сверхдлинных слов */
+  word-break: normal;           /* на случай, если где-то стоит break-all — он и рвёт слова */
+}
 }
 /*рамка слева*/
 .dialogue-box-left{
   margin-right: 50%;
   width: 50%;
+-webkit-hyphens: auto;
+  hyphens: auto;                /* переносы по слогам с дефисом */
+  overflow-wrap: break-word;    /* страховка на случай сверхдлинных слов */
+  word-break: normal;           /* на случай, если где-то стоит break-all — он и рвёт слова */
+}
 }
 /*рамка красная*/
 .dialogue-box-red {
@@ -761,12 +774,15 @@ select {
     font-size: 16px;
   }
 
-p {
-  overflow-wrap: break-word;   /* длинные слова переносятся целиком, а не посреди */
-  word-wrap: break-word;       /* то же самое, для старых браузеров */
-  hyphens: auto;               /* аккуратные переносы по слогам */
-  text-wrap: pretty;
+.dialogue-box-right,
+.dialogue-box-left,
+.dialogue-box-center {
+  -webkit-hyphens: auto;
+  hyphens: auto;                /* переносы по слогам с дефисом */
+  overflow-wrap: break-word;    /* страховка на случай сверхдлинных слов */
+  word-break: normal;           /* на случай, если где-то стоит break-all — он и рвёт слова */
 }
+
   .price, .phone, .nowrap {
     white-space: nowrap;
   }

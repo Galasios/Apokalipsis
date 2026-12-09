@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html>
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1" name="viewport">
@@ -565,10 +565,6 @@ background-image: url("images/weapon.jpeg");
 /*фон локации 9*/
 tw-story[tags~="location_9"]{
 background-image: url("images/apteka.jpeg");
-		}
-/*фон локации 10*/
-tw-story[tags~="location_10"]{
-background-image: url("images/family.jpg");
 		}
 /*фон локации 11*/
 tw-story[tags~="location_11"]{
@@ -1201,7 +1197,7 @@ setInterval(function () {
 ]
 
 (event: when $choice is &quot;-Это было далеко, уверен, что нам нечего бояться&quot;)[
-  (replace: ?scene)[&lt;img src=&quot;images/zombi2.jpeg&quot; class=&quot;overlay-img-2 danger-title&quot; alt=&quot;Наложение&quot;&gt;Вы не спеша продолжаете забивать рюкзак запасами, но вдруг слышите похожий рёв совсем близко.Вы оборачиваетесь к Светлане и видите, как  нечто врывается в магазин и бросается на неё.В доли секунды они оказываются оба на полу.Незнакомец с дикими воплями, пытаеться вцепиться в шею вашей спутницы.Вы, не раздумывая, бросаетесь к ней на помощь, хватаете наглеца и откидываете его в сторону.Незнакомец тут же снова вскочил на ноги и уставился на вас.В полумраке вы не могли разглядеть его, но что-то явно было не так с его лицом.Нападавший как-то странно подёргал головой и бросился к вам, но в ту же секунду перед вами выскачила Светлана и брызнула непонятно откуда взявшимся у неё перцовым баллончиком нападавшему в лицо.Он резко остановился, но не схватился за лицо, не начал кашлять и задыхаться а просто уставился на девушку, будто опешил от такой наглости.Вы краем глаза заметили разделочный топорик на прилавке и, не теряя времени, пока незнакомец был в растерянности, схватили его и нанесли удар в висок.Тело незнакомца несколько раз конвульсивно дёрнулось и упало обмякшее на пол.Повисла гробовая тишина.&quot;; 
+  (replace: ?scene)[&lt;img src=&quot;images/zombi2.jpeg&quot; class=&quot;overlay-img-2 danger-title&quot; alt=&quot;Наложение&quot;&gt;Вы не спеша продолжаете забивать рюкзак запасами, но вдруг слышите похожий рёв совсем близко.Вы оборачиваетесь к Светлане и видите, как  нечто врывается в магазин и бросается на неё.В доли секунды они оказываются оба на полу.Незнакомец с дикими воплями, пытаеться вцепиться в шею вашей спутницы.Вы, не раздумывая, бросаетесь к ней на помощь, хватаете наглеца и откидываете его в сторону.Незнакомец тут же снова вскочил на ноги и уставился на вас.В полумраке вы не могли разглядеть его, но что-то явно было не так с его лицом.Нападавший как-то странно подёргал головой и бросился к вам, но в ту же секунду перед вами выскачила Светлана и брызнула непонятно откуда взявшимся у неё перцовым баллончиком нападавшему в лицо.Он резко остановился, но не схватился за лицо, не начал кашлять и задыхаться а просто уставился на девушку, будто опешил от такой наглости.Вы краем глаза заметили разделочный топорик на прилавке и, не теряя времени, пока незнакомец был в растерянности, схватили его и нанесли удар в висок.Тело незнакомца несколько раз конвульсивно дёрнулось и упало обмякшее на пол.Повисла гробовая тишина.
     [[Посветить фонариком-&gt;Пора возвращаться]]
   ]
 ]
@@ -1226,9 +1222,9 @@ setInterval(function () {
   &lt;label for=&quot;Выбрать вариант:&quot;&gt;Вы:&lt;/label&gt;
 
 
-(dropdown: bind $choice, &quot;Выбрать вариант:&quot;, &quot;-Нужно валить мы привлекли много внимания!&quot;, &quot;-Что это было?Не похоже на зверей.&quot;)
+(dropdown: bind $choice, &quot;Выбрать вариант:&quot;, &quot;-Нужно валить, мы привлекли много внимания!&quot;, &quot;-Что это было?Не похоже на зверей.&quot;)
 
-(event: when $choice is &quot;-Нужно валить мы привлекли много внимания!&quot;)[
+(event: when $choice is &quot;-Нужно валить, мы привлекли много внимания!&quot;)[
   (replace: ?scene)[&lt;img src=&quot;images/zombi3.jpeg&quot; class=&quot;overlay-img-2 danger-title&quot; alt=&quot;Наложение&quot;&gt;Вы бросаетесь к выходу.Выскочив на улицу, вы замечаете какое-то движение тёмных силуэтов.Вы быстро меняете направление и прячетесь за разваленую плиту, находившуюся рядом.Тут вы понимаете, что ваш напарник даже и не думал следовать за вами.Замелькали фигуры, они все ломанулись в оружейную.На ваше счастье, они вас не заметили.Но Володя, похоже был в опасности, вряд ли они так бежали поздороваться.Крик, визг и автоматная очередь раздались из магазина.Вы не решились выйти из укрытия, и только когда все умолкло, вы осторожно выбрались из укрытия и подошли к окну.Темнота не давала вам разглядеть, что внутри, но признаков движения вы не заметили.Вы перезарядили пистолет и все же решили зайти.Бросать своего спутника вам не хотелось.
 [[Открыть дверь]]
 ]
@@ -1404,7 +1400,7 @@ setInterval(function () {
 ]
 ]
 ]
-&lt;/div&gt;</tw-passagedata><tw-passagedata pid="16" name="Пора возвращаться" tags="location_18" position="175,325" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="16" name="Пора возвращаться" tags="location_6" position="175,325" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;, &#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
 
@@ -1454,7 +1450,7 @@ setInterval(function () {
 &lt;/div&gt;
 (set: $_version to &quot;1.0&quot;)
 (set: $_slot to &quot;autosave&quot;)
-</tw-passagedata><tw-passagedata pid="18" name="пора домой" tags="location_14" position="325,325" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
+</tw-passagedata><tw-passagedata pid="18" name="пора домой" tags="location_14" position="350,325" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;, &#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
 
@@ -1467,7 +1463,7 @@ setInterval(function () {
 |box&gt;[(transition: &quot;dissolve&quot;)[
     (replace: ?box)[
       (transition: &quot;dissolve&quot;)[
-        (text-colour: #7ee787)[Светлана]:&lt;br&gt;—&quot;Это вы его так изуродовали?
+        (text-colour: #7ee787)[Светлана]:&lt;br&gt;-Это вы его так изуродовали?
 
 (text-colour: #7ee787)[Вы]:(link: &quot;—Я этого не хотел, ну если бы не я его, думаю, мы бы сейчас не разговаривали бы.&quot;)[
   (replace: ?box)[
@@ -1505,7 +1501,7 @@ setInterval(function () {
 ]
       ]
     ]
-&lt;/div&gt;</tw-passagedata><tw-passagedata pid="19" name="оглянуться" tags="location_10" position="150,25" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="19" name="оглянуться" tags="location_9" position="150,25" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;, &#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
 &lt;div class=&quot;rad-glow&quot;&gt;&lt;h1&gt;Новое знакомство&lt;/h1&gt;&lt;/div&gt;
@@ -1658,6 +1654,7 @@ setInterval(function () {
 ]
 ]
 ]
+]
       ]
     ]
   ] изодрал?
@@ -1709,7 +1706,7 @@ setInterval(function () {
 (set: $zdorovie to $zdorovie + 40)
 (set: $psihika to $psihika + 40)
 ]
-</tw-passagedata><tw-passagedata pid="26" name="метро" tags="location_3" position="475,675" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/yjas.mp3&lt;/div&gt;
+</tw-passagedata><tw-passagedata pid="26" name="метро" tags="location_3" position="450,675" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/yjas.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;, &#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
 
@@ -1726,7 +1723,7 @@ setInterval(function () {
 
 (event: when $choice is &quot;-Возможно она уже зомби.Вдвоём вам не дойти до бункера.&quot;)[
  (replace: ?scene)[&lt;img src=&quot;images/trus.jpeg&quot; class=&quot;overlay-img-2 danger-title&quot; alt=&quot;Наложение&quot;&gt;Вы  резко развернулись в противоположную сторону и начали бежать.Визг мертвецов стал утихать, значит, вы продвигались быстрее, чем они.Вы подумали, что, возможно Марья Ивановна уже превратилась в зомби и теперь вместе с ними ищет, кого бы разорвать на куски.А если нет...
-Похоже, совесть будет мучить вас до конца ваших дней.Вы повернули на нужном вам повороте и увидели двери в [[30.10.20.50.30]]
+Похоже, совесть будет мучить вас до конца ваших дней.Вы повернули на нужном вам повороте и увидели двери в [[бункер-&gt;30.10.20.50.30]]
 ]
 ]
 (event: when $choice is
@@ -1982,8 +1979,7 @@ setInterval(function () {
                 (replace: ?box)[
                   (transition: &quot;flicker&quot;)[
                     (text-colour: #7ee787)[Марья Ивановна]:&lt;br&gt;—Ладно дружище, береги себя. - Она достала из кармана печенье,  которое прихватила с собой в бункере,  и положила рядом с собакой. Пёс долго не раздумывал и проглотил его за считаные секунды. Будто догадавшись о ваших намерениях,  он не стал идти за вами и остался обречённо сидеть во мраке.
-
-                    [[Покинуть аптеку2]]
+[[Покинуть аптеку-&gt;Покинуть аптеку2]]
                   ]
                 ]
               ]
@@ -2006,7 +2002,7 @@ setInterval(function () {
 &lt;div class=&quot;dialogue-box dialogue-box-red dialogue-box-left&quot;&gt;Набив рюкзаки лекарствами и едой, вам пора было возвращаться в бункер.Вы первым вышли на улицу и застыли на месте от неожиданности.Впереди вас стоял тёмный силуэт.На улице еще темно, но силуэт явно человеческий. Несколько секунд вы молча смотрели друг на друга, но вдруг силуэт срывается с места и с диким воплем мчится на вас.Вы стоите, оцепенев от неожиданности.Незнакомец резким толчком сбивает вас с ног и вы вместе падаете на землю.&lt;/div&gt;
 &lt;div class=&quot;dialogue-box dialogue-box-red dialogue-box-right&quot;&gt;Напавший на вас человек пытается укусить вас в область шеи, и вы с трудом удерживаете его за плечи.По силуэту было понятно, что он тощий, но силы в нем было немерено.Ещё бы несколько секунд, и он впился бы вам в горло.Но тут буквально кто то снёс его с вас.&lt;/div&gt;
 &lt;div class=&quot;dialogue-box dialogue-box-red dialogue-box-left&quot;&gt;Это оказался бультерьер.На всём ходу, он вцепился незнакомцу в горло и трепал его так безжалостно, пока не прозвучал характерный хруст костей.Пёс еще некоторое время держал его мертвой хваткой, затем понял, что всё кончено, разжал челюсть и сел рядом, высунув язык.
-Вы подошли к телу и [[посветили фонариком-&gt;бункер6]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="36" name="Покинуть аптеку2" tags="location_11" position="975,700" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/yjas.mp3&lt;/div&gt;
+Вы подошли к телу и [[посветили фонариком-&gt;бункер6]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="36" name="Покинуть аптеку2" tags="location_11" position="1150,700" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/yjas.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;, &#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
 &lt;div class=&quot;rad-glow&quot;&gt;&lt;h1&gt;Незваный гость&lt;/h1&gt;&lt;/div&gt;
@@ -2036,7 +2032,7 @@ setInterval(function () {
         ]
  ]
 
-&lt;/div&gt;</tw-passagedata><tw-passagedata pid="37" name="бункер6" tags="location_12" position="625,750" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="37" name="бункер6" tags="location_12" position="625,725" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;, &#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
 &lt;div class=&quot;rad-glow&quot;&gt;&lt;h1&gt;Осознание&lt;/h1&gt;&lt;/div&gt;
@@ -2117,7 +2113,7 @@ setInterval(function () {
 (else:)[
 [[День 2]]
 ]
-&lt;/div&gt;</tw-passagedata><tw-passagedata pid="40" name="фонарик" tags="location_6" position="950,825" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="40" name="фонарик" tags="location_6" position="925,775" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;, &#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
 
@@ -2161,12 +2157,12 @@ setInterval(function () {
 ]
 ]
 ]
-&lt;/div&gt;</tw-passagedata><tw-passagedata pid="41" name="улица" tags="location_11" position="800,750" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/yjas.mp3&lt;/div&gt;
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="41" name="улица" tags="location_11" position="775,725" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/yjas.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;, &#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
 &lt;div class=&quot;rad-glow&quot;&gt;&lt;h1&gt;Незваный гость&lt;/h1&gt;&lt;/div&gt;
 &lt;div class=&quot;dialogue-box dialogue-box-red dialogue-box-center&quot;&gt;Выйдя из оружейной, вы собирались отправиться в продуктовый магазин, но заметили, что в отдалении стоит тёмный силуэт.Некоторое время вы смотрели друг на друга, но внезапно силуэт срывается с места и несётся на вас с визгами и рычанием.В моменте вы растерялись и просто смотрели,  как он приближается.Когда он был совсем рядом, прозвучал выстрел.У нападавшего дёрнулась голова и его отбросило назад.Тело его шлёпнулось на землю.&lt;/div&gt;
-&lt;div class=&quot;dialogue-box dialogue-box-red dialogue-box-left&quot;&gt;Прийдя в себя, вы поняли, что это Марья Ивановна, возможно, спасла вам жизнь.Вы решили рассмотреть тело и включили [[фонарик.-&gt;тело]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="42" name="тело" tags="location_14" position="725,900" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
+&lt;div class=&quot;dialogue-box dialogue-box-red dialogue-box-left&quot;&gt;Прийдя в себя, вы поняли, что это Марья Ивановна, возможно, спасла вам жизнь.Вы решили рассмотреть тело и включили [[фонарик.-&gt;тело]]&lt;/div&gt;</tw-passagedata><tw-passagedata pid="42" name="тело" tags="location_14" position="675,850" size="100,100">&lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/apteka.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;, &#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
 &lt;div class=&quot;rad-glow&quot;&gt;&lt;h1&gt;Осознание&lt;/h1&gt;&lt;/div&gt;
@@ -2200,7 +2196,7 @@ setInterval(function () {
 ]
 ]
 ]
-&lt;/div&gt;</tw-passagedata><tw-passagedata pid="43" name="дом5" tags="location_3" position="475,875" size="100,100">
+&lt;/div&gt;</tw-passagedata><tw-passagedata pid="43" name="дом5" tags="location_3" position="500,825" size="100,100">
 &lt;div class=&quot;track-name&quot; style=&quot;display:none&quot;&gt;audio/metro.mp3&lt;/div&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.pause(); a.setAttribute(&#39;data-pause&#39;, &#39;1&#39;)&quot;&gt;🔇 Звук: выкл&lt;/button&gt;
 &lt;button type=&quot;button&quot; class=&quot;btn-music active&quot; onclick=&quot;let a=document.getElementById(&#39;bg-music&#39;); a.removeAttribute(&#39;data-pause&#39;); a.play()&quot;&gt;🔊 Звук: вкл&lt;/button&gt;
